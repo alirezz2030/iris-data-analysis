@@ -1,0 +1,12 @@
+Metric,Value
+Original Rows,150
+Rows After Assessment,150
+Rows Removed,0
+Columns,5
+Missing Values,0
+Exact Duplicate Rows,1
+Duplicate Rows Removed,0
+Invalid Records,0
+IQR Outlier Flags,4
+Outliers Removed,0
+Cleaning Required,No

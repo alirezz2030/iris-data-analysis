@@ -1,0 +1,13 @@
+feature,group1,group2,cohens_d,absolute_d
+sepal_length,setosa,versicolor,-2.104197253509822,2.104197253509822
+sepal_length,setosa,virginica,-3.077239164015881,3.077239164015881
+sepal_length,versicolor,virginica,-1.12583305194396,1.12583305194396
+sepal_width,setosa,versicolor,1.8909951696257195,1.8909951696257195
+sepal_width,setosa,virginica,1.2900698179261456,1.2900698179261456
+sepal_width,versicolor,virginica,-0.6411521500443637,0.6411521500443637
+petal_length,setosa,versicolor,-7.898543878307619,7.898543878307619
+petal_length,setosa,virginica,-9.997237251419188,9.997237251419188
+petal_length,versicolor,virginica,-2.520755888276997,2.520755888276997
+petal_width,setosa,versicolor,-6.816068308715439,6.816068308715439
+petal_width,setosa,virginica,-8.557159503923438,8.557159503923438
+petal_width,versicolor,virginica,-2.9250734094820294,2.9250734094820294
