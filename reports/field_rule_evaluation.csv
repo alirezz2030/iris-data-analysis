@@ -1,0 +1,3 @@
+feature,lower_cutoff_cm,upper_cutoff_cm,rule,n,correct,errors,accuracy,errors_when_true_setosa,errors_when_true_versicolor,errors_when_true_virginica
+petal_length,2.5,4.75,<2.5 setosa | 2.5-4.7 versicolor | >=4.8 virginica,150,143,7,0.9533333333333334,0,6,1
+petal_width,0.8,1.75,<0.8 setosa | 0.8-1.7 versicolor | >=1.8 virginica,150,144,6,0.96,0,1,5
