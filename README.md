@@ -128,3 +128,9 @@ LinkedIn: [www.linkedin.com/in/narimannamjo](https://www.linkedin.com/in/nariman
 If you found this project useful, share it on LinkedIn:
 
 [![Share on LinkedIn](https://img.shields.io/badge/Share%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Falirezz2030%2Firis-data-analysis)
+
+---
+
+## License
+
+MIT License — see [`LICENSE`](LICENSE).
