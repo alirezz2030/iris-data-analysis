@@ -120,7 +120,7 @@ The pooled r = 0.963 is much stronger than any within-species value. It is large
 
 ## 6. Limitations
 
-- Only 150 observations and three species are included; the dataset is curated, not a random sample of all Iris populations.
+- Only 150 observations and three species are included. The measurements are not a random sample — Edgar Anderson collected them at specific sites — so the p-values describe these 150 flowers, not Iris populations in general.
 - Only four numerical measurements are available; there are no environmental, geographic, or sampling-context variables.
 - The field-rule thresholds were chosen and evaluated on the same data, so accuracy is likely optimistic.
 - Shapiro-Wilk rejects normality for petal width in Setosa and Versicolor.

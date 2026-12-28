@@ -29,7 +29,7 @@ The rule gets **143 of 150 flowers right (95.3%) and fails on 7 (4.7%)**. Every 
 - Fisher, R. A. (1936). "The use of multiple measurements in taxonomic problems." *Annals of Eugenics*, 7(2), 179–188.
 - UCI Machine Learning Repository, Iris Data Set: <https://archive.ics.uci.edu/dataset/53/iris> (measurements collected by Edgar Anderson).
 - **Known quirk:** the UCI file contains one exact duplicate record (rows 102 and 143, a Virginica flower with 5.8, 2.7, 5.1, 1.9 cm). It is retained and documented rather than silently removed.
-- This is a small, classic, curated dataset. Results describe these 150 flowers and should not be generalized to all Iris populations.
+- This is a small, classic, curated dataset. The measurements are not a random sample — Edgar Anderson collected them at specific sites — so the p-values describe these 150 flowers and should not be generalized to all Iris populations.
 
 ## Methods at a glance
 
